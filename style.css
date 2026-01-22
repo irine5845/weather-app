@@ -1,0 +1,57 @@
+body {
+    background-color: #0f172a;
+    color: #e5e7eb;
+    transition: all 0.5s ease;
+    font-family: Arial, sans-serif;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.weather-card {
+    width: 320px;
+    border-radius: 20px;
+    padding: 30px;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    color: #e5e7eb;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transition: all 0.5s ease;
+}
+
+input {
+    background-color: rgba(2,6,23,1) !important;
+    color: #e5e7eb !important;
+    border: 1px solid #334155;
+    transition: all 0.3s ease;
+}
+input::placeholder { color: #94a3b8; }
+
+button {
+    background-color: #2563eb;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.weather-icon {
+    font-size: 60px;
+    margin: 10px 0;
+    transition: transform 0.3s ease;
+}
+.weather-icon:hover { transform: scale(1.2); }
+
+@keyframes rain {
+    0% { transform: translateY(-10px); opacity: 0.5; }
+    100% { transform: translateY(100px); opacity: 0; }
+}
+.rain-drop {
+    position: absolute;
+    top: 0;
+    width: 2px;
+    height: 10px;
+    background: #4dabf7;
+    animation: rain 1s linear infinite;
+}
+
+@media (max-width: 400px) {
+    .weather-card { width: 90%; }
+}
