@@ -4,6 +4,7 @@ A dark-mode, responsive weather app that shows current weather for any city worl
 ![Weather App Screenshot](images/screenshot(46).png)
 
 
+
 🔹 Features
 
 Dark mode by default with toggle option
